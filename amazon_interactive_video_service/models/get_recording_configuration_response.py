@@ -1,0 +1,15 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+from .recording_configuration import RecordingConfiguration, RecordingConfigurationDict
+
+
+class GetRecordingConfigurationResponse(SdkBaseModel):
+    recording_configuration: Optional[RecordingConfiguration] = Field(default=UNSET, alias="recordingConfiguration")
+
+
+class GetRecordingConfigurationResponseDict(TypedDict):
+    recording_configuration: NotRequired[RecordingConfigurationDict]
